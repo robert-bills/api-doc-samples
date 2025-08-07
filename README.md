@@ -10,7 +10,7 @@ Where noted, work samples created for clients or employers are included with att
 
 These examples were written to demonstrate API design, documentation clarity, and developer-first thinking.
 
-- **PayPilot** — A RESTful payment API (supports Create and Refund Payment endpoints)
+- [**PayPilot**](mocks/paypilot/paypilot-api-doc.md) — A RESTful payment API (supports Create and Refund Payment endpoints)
 - **TaskWhiz** — A RESTful task manager API with typical CRUD operations
 
 ---
