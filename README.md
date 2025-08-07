@@ -18,8 +18,9 @@ These examples were written to demonstrate API design, documentation clarity, an
 ## 🏗️ Real-World Work Samples
 
 ### Agile Process Teams – Supply Chain Work Management (APT-SCWM)
+- [APT-SCWM Case Study](tracelink_case_study.md)  
 
-⚠️ *The following materials were written by me during my time at TraceLink, as part of our Developer Experience and Integration enablement initiatives.*
+⚠️ *The following materials were written by me during my time at TraceLink, as part of our Developer Relations enablement initiatives.*
 
 This sample includes:
 
@@ -31,4 +32,4 @@ This sample includes:
 These materials are presented strictly for educational and portfolio demonstration.  
 **No ownership of the APT-SCWM API or TraceLink intellectual property is claimed or should be inferred.**
 
-📎 [View the APT-SCWM Code Sample Repository](https://github.com/tracelink/code-samples/tree/main)
+📎 [View the APT-SCWM Code Sample Repository](https://github.com/tracelink/code-samples)
