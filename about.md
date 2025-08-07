@@ -1,6 +1,6 @@
 # About This Repository
 
-Welcome to my API Documentation Samples repository. This collection showcases my ability to write developer-first, technically accurate, and easy-to-follow API documentation — backed by real-world experience in DevRel, instructional design, and secure system integration.
+Welcome to my API Documentation Samples repository. This collection showcases my ability to write developer-first, technically accurate, and easy-to-follow API documentation backed by real-world experience in DevRel, instructional design, and secure system integration.
 
 ## Purpose
 
